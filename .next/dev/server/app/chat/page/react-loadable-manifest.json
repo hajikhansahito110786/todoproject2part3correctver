@@ -1,0 +1,10 @@
+{
+  "[project]/app/components/ChatInterface.jsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/app/components/ChatInterface.jsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/app_components_ChatInterface_293dfa35.css",
+      "static/chunks/app_components_ChatInterface_jsx_37f0985d._.js",
+      "static/chunks/app_components_ChatInterface_jsx_94f5a2a2._.js"
+    ]
+  }
+}
